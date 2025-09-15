@@ -35,7 +35,7 @@ public class ProductService {
                     product.setStock(productDetails.getStock());
                     return productRepository.save(product);
                 })
-                .orElse(null); // Retorna 'null' si el producto no se encuentra
+                .orElse(null);
     }
 
     public void deleteProduct(Long id) {

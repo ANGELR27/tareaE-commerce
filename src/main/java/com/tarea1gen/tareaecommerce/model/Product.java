@@ -18,11 +18,11 @@ public class Product {
     private Double price;
     private Integer stock;
 
-    // Constructor vacío (obligatorio para JPA)
+
     public Product() {
     }
 
-    // Constructor con todos los campos
+
     public Product(Long id, String name, String description, Double price, Integer stock) {
         this.id = id;
         this.name = name;
